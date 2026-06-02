@@ -15,7 +15,7 @@ const AuthLayout = (WraperContent) => {
         <AuthenticationWrap style={{ backgroundImage: `url("${require('../../../static/img/admin-bg-light.png')}")` }}>
           <div className="ninjadash-authentication-wrap">
             <div className="ninjadash-authentication-brand">
-              <img src={require(`../../../static/img/logo_dark.svg`).default} alt="" />
+              <img src={`${process.env.PUBLIC_URL}/logo.png`} alt="Zarbotics" style={{ height: '60px', width: 'auto', maxWidth: '260px', objectFit: 'contain' }} />
             </div>
             <WraperContent />
           </div>

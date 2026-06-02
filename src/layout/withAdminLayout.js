@@ -142,15 +142,11 @@ const ThemeLayout = (WrappedComponent) => {
                     to="/"
                   >
                     <img
-                      src={
-                        layoutMode === 'lightMode'
-                          ? require(`../static/img/logo_dark.svg`).default
-                          : require(`../static/img/logo_white.svg`).default
-                      }
-                      alt=""
-                      style={{ maxWidth: '65px', marginRight: '18px' }}
+                      src={`${process.env.PUBLIC_URL}/logo.png`}
+                      alt="Zarbotics"
+                      style={{ height: '42px', width: 'auto', maxWidth: '180px', objectFit: 'contain' }}
                     />
-                    DIAMOND EVENTS
+                    {/* Zarbotics Events */}
                   </Link>
                   <>
                     <div className="ninjadash-header-content__right d-flex">

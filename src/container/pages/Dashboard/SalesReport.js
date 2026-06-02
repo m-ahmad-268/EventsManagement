@@ -139,7 +139,7 @@ const SalesReport = React.memo(({ title }) => {
   // --- Function to prepare data for export (CSV/XLSX/Print) ---
   const prepareExportData = () => {
     const monthName = getMonthName();
-    const headerTitle = `Diamond Events ${monthName} Sales Report`;
+    const headerTitle = `Zarbotics Events ${monthName} Sales Report`;
 
     const data = [];
 
@@ -230,7 +230,7 @@ const SalesReport = React.memo(({ title }) => {
           const csvDataRows = exportData.slice(2); // Get "Day", "New Customers", "Total Events Booked" and data rows
 
           // For CSV, just put the main title in the first cell of the first row
-          const csvHeaderTitle = [`Diamond Events ${getMonthName()} Sales Report`];
+          const csvHeaderTitle = [`Zarbotics Events ${getMonthName()} Sales Report`];
           const finalCsvData = [csvHeaderTitle, ...csvDataRows];
 
           const ws = XLSX.utils.aoa_to_sheet(finalCsvData);
@@ -421,7 +421,7 @@ const SalesReport = React.memo(({ title }) => {
       {/* Ref moved to the outermost div */}
       <div ref={componentRef} style={{ display: 'none' }}>
         <div style={{ padding: '20px', fontFamily: 'Arial, sans-serif' }}>
-          <h1 style={{ textAlign: 'center', marginBottom: '30px' }}>Diamond Events {getMonthName()} Sales Report</h1>
+          <h1 style={{ textAlign: 'center', marginBottom: '30px' }}>Zarbotics Events {getMonthName()} Sales Report</h1>
           <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '20px' }}>
             <thead>
               <tr>

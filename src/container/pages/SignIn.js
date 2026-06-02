@@ -96,7 +96,7 @@ function SignIn() {
           <AuthFormWrap>
             <div className="ninjadash-authentication-top">
               <h2 className="ninjadash-authentication-top__title">
-                Welcome to Diamond Events
+                Welcome to Zarbotics Events
                 {/* Sign in To Zarbotics Workspace */}
               </h2>
             </div>
